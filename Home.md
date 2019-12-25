@@ -1,1 +1,2 @@
-Welcome to the Java wiki!
+# 目录
+1. [父类方法](./父类方法.md)
